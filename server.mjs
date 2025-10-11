@@ -7,7 +7,13 @@ import { ObjectId } from "mongodb";
 
 dotenv.config();
 const app = express();
-app.use(cors());
+
+app.use(cors({
+  origin: ["https://unthinkablefrontend.onrender.com"], // allow your frontend
+  methods: ["GET", "POST", "DELETE", "PUT"], // allowed HTTP methods
+  credentials: true // if you plan to send cookies/auth headers
+}));
+
 app.use(express.json());
 
 // Initialize Groq-compatible client
