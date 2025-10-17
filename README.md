@@ -48,9 +48,6 @@ The backend of **Unthinkable**, a smart task manager application, built using **
 - **DELETE /api/delete-task/:id** - Delete a task
 - **GET /api/history** - Retrieve task history
 
-## Deployed Backend
-[Backend URL](https://unthinkablebackend.onrender.com)
-
 ## Video Demo
 [Watch Demo](https://drive.google.com/file/d/1RmTzrIvbpvWmHJWJmUTeFvNyXnc_jmLU/view?usp=sharing)
 
